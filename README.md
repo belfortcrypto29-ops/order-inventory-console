@@ -1,6 +1,6 @@
 # Stockroom · Order & Inventory Console
 
-An operations console for a warehouse that cannot sell the same last unit twice. React talks to a small TypeScript API; PostgreSQL enforces the stock invariant even when two requests arrive together. All names and records are fictitious.
+Stockroom lets you reserve items for orders, cancel reservations and see what changed. The demo starts with one item left and two orders trying to reserve it. PostgreSQL lets only one of them through.
 
 ## Run locally
 
