@@ -1,0 +1,16 @@
+{
+  "name": "order-inventory-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "start": "node server/index.ts",
+    "db:seed": "node server/seed.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test test/reservation.test.ts"
+  },
+  "dependencies": {"pg": "^8.16.3", "react": "^19.1.1", "react-dom": "^19.1.1"},
+  "devDependencies": {"@types/node": "^22.15.0", "@types/pg": "^8.15.5", "@types/react": "^19.1.0", "@types/react-dom": "^19.1.0", "typescript": "^5.8.3", "vite": "^7.1.12"}
+}
